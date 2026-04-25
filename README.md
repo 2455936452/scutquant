@@ -35,3 +35,10 @@
 
 ## 数据处理流程（到执行回测前）  
 ![2](https://user-images.githubusercontent.com/101194077/209441805-ecee94f8-794a-4431-819f-73f66d182aef.png)
+
+
+### 包的使用
+把scutquant全文件保存到项目同一文件夹中，直接在项目中import即可
+
+### 实践案例使用
+把scutquant包放在实践案例文件夹中，设置configs.config中的token为你的tushare的token，data_folder_path为你的数据来源即可
